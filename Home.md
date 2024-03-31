@@ -1,2 +1,3 @@
 Welcome to the learngithub wiki!
-1
+
+[Test](./Test2.md)
